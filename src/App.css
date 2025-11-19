@@ -1,0 +1,225 @@
+/* src/App.css */
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* NAVBAR – styles communs */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar-logo a {
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.navbar-link {
+    text-decoration: none;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.navbar-link:hover {
+    transform: translateY(-1px);
+}
+
+/* NAVBAR – variantes par thème */
+
+body.theme-dark .navbar {
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+body.theme-light .navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+body.theme-dark .navbar-link:hover {
+    background: rgba(148, 163, 184, 0.16);
+}
+
+body.theme-light .navbar-link:hover {
+    background: rgba(148, 163, 184, 0.2);
+}
+
+body.theme-dark .navbar-link-active {
+    background: #3b82f6;
+    color: white;
+}
+
+body.theme-light .navbar-link-active {
+    background: #2563eb;
+    color: white;
+}
+
+/* CONTENU */
+
+.app-main {
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* CARDS – base */
+
+.card {
+    border-radius: 1rem;
+    padding: 1.75rem;
+    max-width: 900px;
+    width: 100%;
+    margin-inline: auto;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card h1 {
+    margin: 0;
+}
+
+/* CARDS – variantes */
+
+body.theme-dark .card {
+    background: #020617;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.9);
+    border: 1px solid #1f2937;
+    color: #e5e7eb;
+}
+
+body.theme-light .card {
+    background: #ffffff;
+    box-shadow: 0 18px 30px rgba(15, 23, 42, 0.18);
+    border: 1px solid #e5e7eb;
+    color: #0f172a;
+}
+
+/* BOUTONS */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease,
+    border-color 0.2s ease, color 0.2s ease;
+}
+
+/* bouton principal */
+
+body.theme-dark .btn {
+    background: #3b82f6;
+    color: white;
+}
+
+body.theme-dark .btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.4);
+}
+
+body.theme-light .btn {
+    background: #2563eb;
+    color: white;
+}
+
+body.theme-light .btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+}
+
+/* bouton secondaire */
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #64748b;
+}
+
+body.theme-light .btn-secondary {
+    border-color: #94a3b8;
+}
+
+.theme-toggle {
+    font-size: 1.1rem;
+}
+
+/* LISTES */
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0;
+}
+
+.list-item {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.list-item + .list-item {
+    margin-top: 0.25rem;
+}
+
+.list-link {
+    text-decoration: none;
+    display: block;
+}
+
+body.theme-dark .list-item:hover {
+    background: rgba(148, 163, 184, 0.12);
+    border-color: #1f2937;
+}
+
+body.theme-light .list-item:hover {
+    background: rgba(148, 163, 184, 0.25);
+    border-color: #cbd5f5;
+}
+
+/* GRILLE DÉTAILS */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* ERREURS */
+
+.error {
+    color: #f97373;
+    margin-top: 0.75rem;
+}
